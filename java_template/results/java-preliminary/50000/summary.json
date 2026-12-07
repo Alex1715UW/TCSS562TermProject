@@ -1,0 +1,10 @@
+{
+  "records": 50000,
+  "transformSeconds": 3.362222991,
+  "loadSeconds": 3.532705532,
+  "querySeconds": 2.472328735,
+  "totalSeconds": 9.367257258,
+  "rowsRetrieved": 50000,
+  "rowsPerSecond": 34448.60572654619,
+  "kilobytesPerSecond": 4049.9758242096414
+}
